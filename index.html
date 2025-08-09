@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+</head>
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>Bienvenue sur mon portfolio</h1>
+        <!-- Barre de navigation -->
+        <nav>
+            <a href="#accueil">Accueil</a> |
+            <a href="#about">À propos</a> |
+            <a href="#work">Travail</a> |
+            <a href="#cv">CV</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Accueil -->
+        <section id="accueil">
+            <h2>Accueil</h2>
+            <p>Bonjour, voici mon portfolio. Vous y trouverez mes compétences, projets et coordonnées.</p>
+            <!-- Vidéo -->
+            <video width="320" controls>
+                <source src="video.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la vidéo.
+            </video>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="about">
+            <h2>À propos</h2>
+            <p>Je suis un développeur passionné par la création de sites et d'applications web.</p>
+            <ul>
+                <li>HTML et CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+            </ul>
+        </section>
+
+        <!-- Section Travail -->
+        <section id="work">
+            <h2>Travail</h2>
+            <p>Voici quelques exemples de projets :</p>
+            <ul>
+                <li>Site vitrine</li>
+                <li>Blog personnel</li>
+                <li>Application mobile</li>
+            </ul>
+            <!-- Audio -->
+            <audio controls>
+                <source src="musique.mp3" type="audio/mpeg">
+                Votre navigateur ne supporte pas l'audio.
+            </audio>
+        </section>
+
+        <!-- Section CV -->
+        <section id="cv">
+            <h2>Mon CV</h2>
+            <table border="1" cellpadding="5">
+                <tr>
+                    <th>Année</th>
+                    <th>Poste</th>
+                    <th>Entreprise</th>
+                </tr>
+                <tr>
+                    <td>2023</td>
+                    <td>Développeur Web</td>
+                    <td>Entreprise A</td>
+                </tr>
+                <tr>
+                    <td>2022</td>
+                    <td>Stagiaire Développement</td>
+                    <td>Entreprise B</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="#" method="post">
+                <label for="name">Nom :</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2025 Mon Nom - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
